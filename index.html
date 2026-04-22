@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proposta Comercial | Allora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --azul: #3B4BC8;
+      --azul-escuro: #252F8A;
+      --azul-claro: #C5CAF0;
+      --amarelo: #E8B84B;
+      --amarelo-claro: #F5DFA0;
+      --rosa: #F2A0B0;
+      --laranja: #E05A3A;
+      --lilas: #9B8FD4;
+      --creme: #F5F0E6;
+      --creme-escuro: #E0D8C8;
+      --preto: #1A1820;
+      --cinza: #6B6680;
+      --branco: #FFFDF9;
+      --shadow: 0 24px 60px rgba(37, 47, 138, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: "Jost", sans-serif;
+      color: var(--preto);
+      background:
+        radial-gradient(circle at top right, rgba(232,184,75,.18), transparent 24%),
+        radial-gradient(circle at left 20%, rgba(242,160,176,.14), transparent 16%),
+        linear-gradient(180deg, #f7f2e9 0%, #f5f0e6 100%);
+      line-height: 1.72;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .cover {
+      min-height: 92vh;
+      background: linear-gradient(135deg, #7f74c8, var(--lilas));
+      color: var(--creme);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 56px 24px;
+      position: relative;
+    }
+
+    .cover-inner {
+      max-width: 920px;
+    }
+
+    .cover-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--creme);
+    }
+
+    .cover h1 {
+      margin: 20px 0 18px;
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(62px, 12vw, 136px);
+      line-height: .84;
+      font-weight: 300;
+      letter-spacing: -3px;
+    }
+
+    .cover h1 em {
+      font-style: italic;
+      color: var(--amarelo-claro);
+    }
+
+    .cover-line {
+      width: 1px;
+      height: 60px;
+      margin: 26px auto;
+      background: var(--amarelo-claro);
+      opacity: .6;
+    }
+
+    .cover p {
+      margin: 0 auto;
+      max-width: 660px;
+      font-size: 20px;
+      color: rgba(245,240,230,.8);
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    section {
+      padding: 82px 0;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--laranja);
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(42px, 6vw, 68px);
+      line-height: .95;
+      font-weight: 300;
+      color: var(--preto);
+    }
+
+    h2 em {
+      font-style: italic;
+      color: var(--azul);
+    }
+
+    .lead {
+      max-width: 760px;
+      color: var(--cinza);
+      font-size: 17px;
+    }
+
+    .hero-grid,
+    .grid-2,
+    .grid-3,
+    .levels-grid,
+    .steps-grid,
+    .pricing-grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .hero-grid {
+      grid-template-columns: 1.1fr .9fr;
+      align-items: stretch;
+    }
+
+    .grid-2 {
+      grid-template-columns: 1fr 1fr;
+      margin-top: 28px;
+    }
+
+    .grid-3,
+    .levels-grid,
+    .pricing-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin-top: 28px;
+    }
+
+    .steps-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin-top: 28px;
+    }
+
+    .card,
+    .hero-card,
+    .band,
+    .pricing-highlight {
+      background: rgba(255,253,249,.88);
+      border: 1px solid rgba(224,216,200,.92);
+      border-radius: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card {
+      padding: 34px;
+    }
+
+    .hero-card.primary {
+      background: linear-gradient(160deg, rgba(255,253,249,.94), rgba(245,240,230,.92));
+    }
+
+    .hero-card h3,
+    .card h3,
+    .pricing-highlight h3 {
+      margin: 0 0 10px;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 36px;
+      line-height: 1;
+      font-weight: 300;
+      color: var(--azul-escuro);
+    }
+
+    .card {
+      padding: 28px;
+    }
+
+    .card p,
+    .card li,
+    .hero-card p,
+    .hero-card li,
+    .pricing-highlight p,
+    .pricing-highlight li {
+      color: var(--cinza);
+    }
+
+    .pill-list,
+    .check-list {
+      list-style: none;
+      margin: 18px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+    }
+
+    .pill-list li {
+      background: white;
+      border-left: 3px solid var(--amarelo);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .check-list li {
+      display: grid;
+      grid-template-columns: 18px 1fr;
+      gap: 10px;
+      align-items: start;
+    }
+
+    .check-list li::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--azul);
+      margin-top: 9px;
+    }
+
+    .band {
+      overflow: hidden;
+      background: linear-gradient(135deg, rgba(37,47,138,.98), rgba(59,75,200,.95));
+      color: var(--creme);
+    }
+
+    .band-inner {
+      padding: 52px;
+      display: grid;
+      grid-template-columns: .92fr 1.08fr;
+      gap: 28px;
+    }
+
+    .band h2 {
+      color: var(--creme);
+    }
+
+    .band h2 em {
+      color: var(--amarelo);
+    }
+
+    .band .lead,
+    .band p {
+      color: rgba(245,240,230,.8);
+    }
+
+    .step-card {
+      padding: 22px;
+      border-radius: 22px;
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.12);
+    }
+
+    .step-card strong {
+      display: block;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 30px;
+      line-height: 1;
+      font-weight: 300;
+      color: var(--amarelo);
+      margin-bottom: 8px;
+    }
+
+    .step-card span {
+      font-size: 14px;
+      color: rgba(245,240,230,.8);
+    }
+
+    .level-tag {
+      display: inline-flex;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .tag-a { background: rgba(197,202,240,.45); color: var(--azul-escuro); }
+    .tag-b { background: rgba(242,160,176,.34); color: #9d2f4c; }
+    .tag-c { background: rgba(232,184,75,.34); color: #8b650f; }
+
+    .pricing-highlight {
+      padding: 34px;
+      background:
+        linear-gradient(160deg, rgba(232,184,75,.14), rgba(255,253,249,.94) 42%),
+        var(--branco);
+    }
+
+    .price {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(46px, 6vw, 72px);
+      line-height: .9;
+      font-weight: 300;
+      color: var(--azul-escuro);
+      margin: 10px 0 4px;
+    }
+
+    .price small {
+      font-size: .42em;
+      color: var(--cinza);
+    }
+
+    .price-stack {
+      margin: 14px 0 16px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .price-row {
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: rgba(59,75,200,.06);
+      border: 1px solid rgba(59,75,200,.1);
+    }
+
+    .price-row strong {
+      display: block;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--cinza);
+      margin-bottom: 6px;
+    }
+
+    .price-row .inline-price {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 38px;
+      line-height: .95;
+      font-weight: 300;
+      color: var(--azul-escuro);
+    }
+
+    .price-row .inline-price small {
+      font-size: .48em;
+      color: var(--cinza);
+    }
+
+    .note {
+      display: inline-flex;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(59,75,200,.08);
+      color: var(--azul-escuro);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .pack-card {
+      padding: 34px;
+      background: linear-gradient(160deg, rgba(197,202,240,.18), rgba(255,253,249,.94) 42%), var(--branco);
+    }
+
+    .mindset {
+      background: linear-gradient(180deg, rgba(255,253,249,.86), rgba(245,240,230,.92));
+      border-top: 1px solid rgba(224,216,200,.9);
+      border-bottom: 1px solid rgba(224,216,200,.9);
+    }
+
+    .final-cta {
+      padding-bottom: 94px;
+    }
+
+    .faq-grid {
+      display: grid;
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .faq-item {
+      background: rgba(255,253,249,.9);
+      border: 1px solid rgba(224,216,200,.92);
+      border-radius: 24px;
+      padding: 24px 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .faq-item h3 {
+      margin-bottom: 10px;
+      font-size: 28px;
+    }
+
+    .final-panel {
+      border-radius: 36px;
+      padding: 52px;
+      background: linear-gradient(135deg, #f4e3a6, #edd58b);
+      color: var(--preto);
+      box-shadow: 0 24px 70px rgba(232, 184, 75, 0.2);
+    }
+
+    .final-panel h2 {
+      max-width: 760px;
+    }
+
+    .final-panel p {
+      max-width: 720px;
+      color: rgba(26,24,32,.82);
+      font-size: 17px;
+    }
+
+    .signature {
+      margin-top: 26px;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 48px;
+      line-height: .9;
+      font-weight: 300;
+      color: var(--azul-escuro);
+    }
+
+    .signature em {
+      color: #fff8e6;
+      font-style: italic;
+    }
+
+    .footer {
+      padding: 24px 0 60px;
+      text-align: center;
+      color: var(--cinza);
+      font-size: 13px;
+    }
+
+    .contact-box {
+      background: linear-gradient(180deg, rgba(255,253,249,.95), rgba(245,240,230,.94));
+    }
+
+    .contact-value {
+      display: inline-block;
+      font-size: 18px;
+      color: var(--azul-escuro);
+      font-weight: 600;
+      word-break: break-word;
+      text-decoration: none;
+      transition: opacity .18s ease, transform .18s ease;
+    }
+
+    .contact-value:hover {
+      opacity: .78;
+      transform: translateY(-1px);
+    }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: 0 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      transition: transform .18s ease, opacity .18s ease, box-shadow .18s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: .92;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--azul-escuro), var(--azul));
+      color: var(--branco);
+      box-shadow: 0 16px 34px rgba(37, 47, 138, 0.22);
+    }
+
+    .btn-secondary {
+      background: rgba(255,253,249,.9);
+      color: var(--azul-escuro);
+      border: 1px solid rgba(59,75,200,.16);
+    }
+
+    .mini-note {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--cinza);
+    }
+
+    .form-callout {
+      margin-top: 24px;
+      padding: 18px 20px;
+      border-radius: 20px;
+      background: rgba(59,75,200,.06);
+      border: 1px solid rgba(59,75,200,.1);
+    }
+
+    .form-callout strong {
+      display: block;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--azul-escuro);
+      margin-bottom: 8px;
+    }
+
+    @page {
+      size: A4;
+      margin: 14mm 12mm 16mm;
+    }
+
+    @media print {
+      html,
+      body {
+        background: #fff !important;
+      }
+
+      body {
+        font-size: 11pt;
+        line-height: 1.55;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .cover {
+        min-height: auto;
+        padding: 26mm 12mm 20mm;
+        page-break-after: always;
+        break-after: page;
+      }
+
+      .wrap {
+        width: 100%;
+      }
+
+      section {
+        padding: 9mm 0;
+      }
+
+      .hero-grid,
+      .grid-2,
+      .grid-3,
+      .levels-grid,
+      .steps-grid,
+      .pricing-grid,
+      .band-inner {
+        grid-template-columns: 1fr !important;
+      }
+
+      .hero-card,
+      .card,
+      .pricing-highlight,
+      .final-panel,
+      .band-inner {
+        box-shadow: none;
+      }
+
+      .band,
+      .pricing-highlight,
+      .hero-card,
+      .card,
+      .final-panel {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      h2 {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      .footer {
+        padding: 8mm 0 0;
+      }
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .grid-2,
+      .grid-3,
+      .levels-grid,
+      .steps-grid,
+      .pricing-grid,
+      .band-inner {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .wrap {
+        width: min(1120px, calc(100% - 28px));
+      }
+
+      .hero-card,
+      .card,
+      .pricing-highlight,
+      .final-panel,
+      .band-inner {
+        padding: 26px 22px;
+      }
+
+      section {
+        padding: 70px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="cover">
+    <div class="cover-inner">
+      <div class="cover-label">Proposta Comercial</div>
+      <h1>all<em>ora</em></h1>
+      <div class="cover-line"></div>
+      <p>Uma proposta de aprendizagem para quem deseja estudar italiano com clareza, acolhimento e aplicação real.</p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap hero-grid">
+        <article class="hero-card primary">
+          <div class="eyebrow">Apresentação</div>
+          <h2>Italiano <em>real</em>, com cultura, conversa e leveza.</h2>
+          <p>
+            O Allora é uma proposta autoral de ensino de italiano criada para quem quer aprender a língua de forma viva,
+            funcional e conectada à vida real. Mais do que estudar regras, o aluno desenvolve escuta, fala, vocabulário,
+            compreensão e presença para se comunicar com mais confiança.
+          </p>
+          <ul class="pill-list">
+            <li>comunicação real em vez de conteúdo solto</li>
+            <li>método com progressão do A0 ao C2</li>
+            <li>aprendizagem acolhedora, sem rigidez excessiva</li>
+            <li>cultura italiana integrada ao processo</li>
+          </ul>
+        </article>
+
+        <article class="hero-card">
+          <div class="eyebrow">Primeiro passo</div>
+          <h3>Uma proposta clara desde o início.</h3>
+          <ul class="check-list">
+            <li>você recebe um formulário inicial para análise de nível</li>
+            <li>depois agendamos um meeting para alinhar sua necessidade</li>
+            <li>juntos definimos o nível mais adequado para começar</li>
+            <li>o percurso já começa com mais clareza e menos insegurança</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap grid-2">
+        <article class="card">
+          <div class="eyebrow">Quem conduz o Allora</div>
+          <h3>Uma vivência real com a língua italiana.</h3>
+          <p>
+            Ciao! Me chamo Ingrid e moro na Itália há <strong>8 anos</strong>. Essa experiência faz parte da base do trabalho desenvolvido no Allora.
+          </p>
+          <p>
+            Ao longo desse tempo, construí repertório real em contextos como rotina cotidiana, cultura italiana,
+            maternidade, saúde, escola, burocracias e comunicação prática da vida real.
+          </p>
+          <p>
+            Isso significa que o italiano trabalhado nas aulas não vem apenas da teoria, mas também da experiência concreta com a língua em uso.
+          </p>
+        </article>
+
+        <article class="card contact-box">
+          <div class="eyebrow">Contato</div>
+          <h3>Fale comigo</h3>
+          <p>Para dúvidas, informações ou agendamento:</p>
+          <ul class="pill-list">
+            <li>
+              <strong>E-mail</strong><br>
+              <a class="contact-value" href="mailto:allorametodo.contato@gmail.com">allorametodo.contato@gmail.com</a>
+            </li>
+            <li>
+              <strong>Instagram</strong><br>
+              <a class="contact-value" href="https://instagram.com/metodo.allora" target="_blank" rel="noopener noreferrer">@metodo.allora</a>
+            </li>
+          </ul>
+          <div class="action-row">
+            <a class="btn btn-primary" href="https://instagram.com/metodo.allora" target="_blank" rel="noopener noreferrer">Abrir Instagram</a>
+            <a class="btn btn-secondary" href="mailto:allorametodo.contato@gmail.com">Escrever e-mail</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap band">
+        <div class="band-inner">
+          <div>
+            <div class="eyebrow" style="color: var(--amarelo);">Método Allora</div>
+            <h2>Uma metodologia para <em>falar</em>, compreender e viver o italiano.</h2>
+            <p class="lead">
+              O Método Allora parte de uma ideia simples: aprender italiano deve ser uma experiência mais humana,
+              clara e possível. O foco não está em decorar o idioma, mas em construir repertório real com segurança.
+            </p>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card">
+              <strong>01</strong>
+              <span>Escuta intencional para desenvolver ouvido, ritmo e familiaridade com a língua.</span>
+            </div>
+            <div class="step-card">
+              <strong>02</strong>
+              <span>Repetição com sentido para gerar segurança sem cair em treino mecânico.</span>
+            </div>
+            <div class="step-card">
+              <strong>03</strong>
+              <span>Contexto real para aprender italiano em situações concretas de comunicação.</span>
+            </div>
+            <div class="step-card">
+              <strong>04</strong>
+              <span>Produção guiada desde cedo, com apoio, direção e progressão.</span>
+            </div>
+            <div class="step-card">
+              <strong>05</strong>
+              <span>Vivência cultural para aproximar a língua da rotina, do comportamento e da vida italiana.</span>
+            </div>
+            <div class="step-card">
+              <strong>06</strong>
+              <span>Um processo que valoriza consistência, presença e evolução real.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="eyebrow">Níveis disponíveis</div>
+        <h2>Uma jornada do <em>A0</em> ao <em>C2</em>.</h2>
+        <p class="lead">
+          O Allora acompanha o aluno do primeiro contato com o italiano até os níveis mais avançados, sempre com uma progressão clara e coerente.
+        </p>
+
+        <div class="levels-grid">
+          <article class="card">
+            <span class="level-tag tag-a">Fondazione</span>
+            <h3>A0, A1 e A2</h3>
+            <ul class="check-list">
+              <li>primeiro contato com a língua</li>
+              <li>comunicação cotidiana inicial</li>
+              <li>autonomia básica para situações reais</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="level-tag tag-b">Espansione</span>
+            <h3>B1 e B2</h3>
+            <ul class="check-list">
+              <li>fala mais espontânea</li>
+              <li>argumentação, clareza e flexibilidade</li>
+              <li>repertório para contextos mais amplos</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="level-tag tag-c">Padronanza</span>
+            <h3>C1 e C2</h3>
+            <ul class="check-list">
+              <li>domínio mais consciente da língua</li>
+              <li>nuance, estilo e repertório sofisticado</li>
+              <li>expressão plena e voz própria em italiano</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="eyebrow">Como funciona</div>
+        <h2>Antes de começar, alinhamos o percurso <em>certo</em> para você.</h2>
+        <p class="lead">
+          A proposta do Allora começa com escuta e direcionamento. A ideia é entender seu momento com o italiano,
+          definir o nível com mais segurança e organizar um formato de aulas coerente com a sua rotina e o seu objetivo.
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>1. Formulário inicial</h3>
+            <p>
+              Primeiro, envio um formulário para entender seu contato prévio com o italiano, sua experiência com escuta,
+              leitura e fala, além das suas metas e do seu momento atual com o idioma.
+            </p>
+            <div class="form-callout">
+              <strong>Link do formulário</strong>
+              <p><a class="contact-value" href="https://forms.gle/T3jFcP3T1ENdPSGd9" target="_blank" rel="noopener noreferrer">Abrir formulário de análise de nível</a></p>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>2. Meeting de alinhamento</h3>
+            <p>
+              Depois, agendamos um meeting para eu compreender sua necessidade com mais profundidade, conversar sobre sua
+              rotina, seus objetivos, sua experiência com o idioma e discutir qual nível faz mais sentido para o seu momento.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>3. Organização do início</h3>
+            <p>
+              Depois da definição do nível, alinhamos a frequência das aulas, o formato mais adequado e o início do percurso.
+              Assim, você começa com mais clareza, com uma proposta ajustada à sua realidade e com expectativa bem definida.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="mindset">
+      <div class="wrap">
+        <div class="eyebrow">Mindset de aprendizagem</div>
+        <h2>Aprender italiano pode ser um processo leve e sem <em>pressão</em>.</h2>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3>Você não precisa ter medo de errar</h3>
+            <p>
+              Errar faz parte da construção da fala. No Allora, o aluno é estimulado a participar, tentar, responder e
+              perguntar. O erro não é tratado como fracasso, mas como parte legítima do caminho.
+            </p>
+            <ul class="check-list">
+              <li>mais participação</li>
+              <li>menos bloqueio</li>
+              <li>mais segurança para se comunicar</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Você não precisa se prender à ideia de “perder o sotaque”</h3>
+            <p>
+              O objetivo não é apagar sua identidade. O foco está em desenvolver clareza, pronúncia mais consciente,
+              escuta refinada e ritmo mais natural. Ter sotaque não significa falar mal.
+            </p>
+            <ul class="check-list">
+              <li>clareza antes de perfeição</li>
+              <li>pronúncia com consciência</li>
+              <li>comunicação viva e compreensível</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="eyebrow">Investimento</div>
+        <h2>Uma proposta clara, com valor alinhado à <em>entrega</em>.</h2>
+
+        <div class="grid-2">
+          <article class="pricing-highlight">
+            <div class="note">Opção 1 | Aula standard</div>
+            <h3>Hora/aula</h3>
+            <div class="price">R$ 85<small>/hora</small></div>
+            <ul class="check-list">
+              <li>a aula segue a proposta regular do método</li>
+              <li>o material utilizado é o material padrão</li>
+              <li>não há cobrança extra de material personalizado</li>
+            </ul>
+          </article>
+
+          <article class="pricing-highlight">
+            <div class="note">Opção 2 | Curso personalizado</div>
+            <h3>Investimento completo</h3>
+            <div class="price-stack">
+              <div class="price-row">
+                <strong>Hora/aula</strong>
+                <div class="inline-price">R$ 80<small>/hora</small></div>
+              </div>
+              <div class="price-row">
+                <strong>Material personalizado</strong>
+                <div class="inline-price">R$ 50<small> pagamento único</small></div>
+              </div>
+            </div>
+            <p>No formato personalizado, existe um valor único de <strong>R$ 50,00</strong> para o material personalizado.</p>
+            <p>
+              Esse formato é indicado para alunos que precisam de um percurso mais direcionado para a própria realidade.
+              Por exemplo: alguém que quer morar na Itália, passar pelo processo de reconhecimento de cidadania ou se preparar
+              para a rotina no país pode precisar de vocabulário específico, linguagem para documentos, repartições, escola,
+              saúde e vida cotidiana.
+            </p>
+            <p>
+              Nesse caso, o valor único de <strong>R$ 50,00</strong> cobre a preparação e a entrega de um material personalizado,
+              construído de acordo com o objetivo do aluno e com as situações que ele realmente vai viver.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="eyebrow">Pack por nível</div>
+        <h2>Cada nível vem acompanhado de um <em>pack completo</em> de aprendizagem.</h2>
+        <div class="grid-2">
+          <article class="card pack-card">
+            <h3>O que compõe o pack</h3>
+            <ul class="check-list">
+              <li>1 livro didático</li>
+              <li>1 livro de exercícios</li>
+              <li>1 book com 110 cards</li>
+              <li>1 guia do aluno</li>
+              <li>1 planilha de acompanhamento</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Por que isso importa</h3>
+            <p>
+              Esse pack amplia o valor pedagógico do percurso, ajuda a organizar os estudos fora da aula e mantém o aluno
+              em contato mais frequente com a língua, com mais clareza, consistência e autonomia.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="eyebrow">Diferenciais</div>
+        <h2>Por que essa proposta é <em>diferente</em>.</h2>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3>O que você encontra no Allora</h3>
+            <ul class="check-list">
+              <li>italiano real, não apenas italiano de livro</li>
+              <li>método autoral e progressão clara</li>
+              <li>ensino com acolhimento e estratégia</li>
+              <li>cultura italiana integrada ao processo</li>
+              <li>repertório ligado à vida concreta</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Para quem essa proposta faz sentido</h3>
+            <ul class="check-list">
+              <li>quem quer aprender italiano do zero</li>
+              <li>quem já estudou antes, mas travou</li>
+              <li>quem deseja um ensino mais humano e menos engessado</li>
+              <li>quem busca italiano para vida real, viagem, mudança ou rotina</li>
+              <li>quem quer um percurso estruturado e possível</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="wrap">
+        <div class="final-panel">
+          <div class="eyebrow" style="color: rgba(26,24,32,.68);">Próximos passos</div>
+          <h2>Se fizer sentido para você, começamos com clareza, método e <em>acolhimento</em>.</h2>
+          <p>
+            O processo segue assim: envio do formulário inicial, agendamento do meeting, definição conjunta do nível,
+            organização do formato das aulas e início do percurso no Allora.
+          </p>
+          <p>
+            Aprender italiano não precisa ser um processo duro, distante ou intimidante. Com direção, método e presença,
+            a língua se torna mais viva e mais possível.
+          </p>
+          <div class="action-row">
+            <a class="btn btn-primary" href="https://forms.gle/T3jFcP3T1ENdPSGd9" target="_blank" rel="noopener noreferrer">Preencher formulário inicial</a>
+            <a class="btn btn-secondary" href="https://instagram.com/metodo.allora" target="_blank" rel="noopener noreferrer">Falar no Instagram</a>
+            <a class="btn btn-secondary" href="mailto:allorametodo.contato@gmail.com">Falar por e-mail</a>
+          </div>
+          <div class="signature">all<em>ora</em></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="eyebrow">Perguntas frequentes</div>
+        <h2>Algumas respostas para dúvidas que podem <em>surgir</em>.</h2>
+        <div class="faq-grid">
+          <article class="faq-item">
+            <h3>Preciso já saber italiano para começar?</h3>
+            <p>
+              Não. O percurso começa exatamente a partir do seu momento atual. Há níveis desde o primeiro contato com a língua.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>Como vocês definem meu nível?</h3>
+            <p>
+              A definição é feita com base no QECR — Quadro Europeu Comum de Referência para Línguas, que organiza a proficiência
+              em níveis como A0, A1, A2, B1, B2, C1 e C2. Primeiro, você preenche o formulário inicial. Depois, analisamos suas
+              respostas considerando critérios como compreensão, produção, repertório, segurança para se comunicar e contato prévio
+              com a língua. A partir dessa análise, levamos uma sugestão de nível para o meeting e, nessa conversa, confirmamos
+              juntos o ponto de partida mais adequado para o seu momento e para o seu objetivo.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>O curso é só para quem quer morar na Itália?</h3>
+            <p>
+              Não. O Allora faz sentido para quem quer aprender italiano com mais clareza, seja para viagem, cultura, rotina,
+              mudança, trabalho ou simplesmente por interesse pessoal.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>Preciso perder o sotaque para falar bem?</h3>
+            <p>
+              Não. O foco está em clareza, pronúncia mais consciente e comunicação viva. Ter sotaque não impede uma boa comunicação.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>O material está incluído?</h3>
+            <p>
+              Sim. Na aula standard, o aluno utiliza o material padrão do método. No formato personalizado, há um valor único
+              para a preparação e entrega do material direcionado à realidade do aluno.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>Posso conversar antes de decidir?</h3>
+            <p>
+              Sim. O meeting existe justamente para isso: entender sua necessidade, esclarecer dúvidas e avaliar se a proposta
+              faz sentido para você neste momento.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      Allora | Italiano real, com cultura, conversa e leveza.
+    </div>
+  </footer>
+</body>
+</html>
